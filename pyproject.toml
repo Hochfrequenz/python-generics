@@ -60,7 +60,7 @@ tests = [
     "pytest==9.2.0"
 ]
 coverage = [
-    "coverage==7.16.2",
+    "coverage==7.18.0",
     {include-group = "tests"}
 ]
 linting = [
